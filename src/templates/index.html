@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruitment System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Recruitment System</h1>
+        <nav>
+            <ul>
+                <li><a href="{{ url_for('jobs.list_jobs') }}">Jobs</a></li>
+                <li><a href="{{ url_for('candidates.view_candidates') }}">Candidates</a></li>
+                <li><a href="{{ url_for('auth.login') }}">Login</a></li>
+                <li><a href="{{ url_for('auth.register') }}">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Find Your Dream Job</h2>
+        <p>Explore the latest job postings and apply today!</p>
+    </main>
+    <footer>
+        <p>&copy; 2023 Recruitment System</p>
+    </footer>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
